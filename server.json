@@ -1,10 +1,16 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "ai.sprites/tiktok-ads",
-  "title": "TikTok Ads by Sprites",
-  "description": "TikTok Ads for AI agents: per-ad results, new hooks, campaigns changed with approval.",
-  "version": "1.0.0",
+  "title": "TikTok Ads (Sprites)",
+  "description": "Read and manage TikTok Ads campaigns and reports from your AI client, with approvals.",
+  "version": "1.1.0",
   "websiteUrl": "https://www.sprites.ai/mcp/tiktok-ads",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.sprites.ai/mcp"
+    }
+  ],
   "repository": {
     "url": "https://github.com/sprites-ai/tiktok-ads-mcp-server",
     "source": "github"
@@ -18,10 +24,15 @@
       ]
     }
   ],
-  "remotes": [
+  "packages": [
     {
-      "type": "streamable-http",
-      "url": "https://mcp.sprites.ai/mcp"
+      "registryType": "mcpb",
+      "identifier": "https://github.com/sprites-ai/tiktok-ads-mcp-server/releases/download/v1.1.0/tiktok-ads-mcp-server-1.1.0.mcpb",
+      "version": "1.1.0",
+      "fileSha256": "b38169d9a800904a97f65a0ae65ab3f3a93611c4c317a81b8884a125391fd5e8",
+      "transport": {
+        "type": "stdio"
+      }
     }
   ]
 }

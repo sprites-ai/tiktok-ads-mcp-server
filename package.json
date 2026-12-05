@@ -1,0 +1,31 @@
+{
+  "name": "tiktok-ads-mcp-server",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Read and manage TikTok Ads campaigns and reports from your AI client, with approvals.",
+  "homepage": "https://www.sprites.ai/mcp/tiktok-ads",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sprites-ai/tiktok-ads-mcp-server.git"
+  },
+  "license": "MIT",
+  "author": "Sprites (https://www.sprites.ai)",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "sprites"
+  ],
+  "bin": {
+    "tiktok-ads-mcp-server": "bin/server.js"
+  },
+  "files": [
+    "bin"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "mcp-remote": "0.16.7"
+  }
+}
