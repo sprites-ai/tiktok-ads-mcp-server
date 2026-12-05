@@ -1,5 +1,7 @@
 # TikTok Ads MCP Server
 
+[![sprites-ai/tiktok-ads-mcp-server MCP server](https://glama.ai/mcp/servers/sprites-ai/tiktok-ads-mcp-server/badges/score.svg)](https://glama.ai/mcp/servers/sprites-ai/tiktok-ads-mcp-server)
+
 Connect TikTok Ads Manager to Claude, ChatGPT, Cursor and any MCP client. See CPA and CTR for every ad, draft the next batch of hooks, and launch or change campaigns, with every change approved by you first.
 
 ![License: MIT](https://img.shields.io/badge/license-MIT-blue) ![MCP: remote](https://img.shields.io/badge/MCP-remote-6E56CF) ![Transport: streamable HTTP](https://img.shields.io/badge/transport-streamable%20HTTP-informational) ![Auth: OAuth](https://img.shields.io/badge/auth-OAuth-success) ![Hosted by Sprites](https://img.shields.io/badge/hosted%20by-Sprites-111111)
@@ -68,6 +70,10 @@ As a client config (Claude Desktop `claude_desktop_config.json`, Cursor `mcp.jso
 
 **Claude Desktop bundle.** Download `tiktok-ads-mcp-server-1.1.0.mcpb` from the
 [latest release](https://github.com/sprites-ai/tiktok-ads-mcp-server/releases/latest) and double-click it to install.
+
+## Try it on Glama
+
+The [Glama listing](https://glama.ai/mcp/servers/sprites-ai/tiktok-ads-mcp-server) shows every tool and its quality score, and lets you call the server from the browser in Glama's MCP Inspector before you install anything.
 
 ## Setup by client
 
